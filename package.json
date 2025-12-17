@@ -1,0 +1,21 @@
+{
+  "name": "pry_lasluisa_e2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "boostrap": "^2.0.0",
+    "bootstrap": "^5.3.0",
+    "latest": "^0.2.0",
+    "lit": "^3.3.1",
+    "vite": "^7.3.0"
+  }
+}
